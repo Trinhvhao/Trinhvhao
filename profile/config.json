@@ -1,0 +1,56 @@
+{
+  "username": "Trinhvhao",
+  "name": "VAN HAO",
+  "role": "Full-Stack Developer building web apps and AI-powered solutions",
+  "location": "Viet Nam",
+  "accent": null,
+  "photo": { "file": "profile/photo.png", "crop": { "x": 38, "y": 24, "size": 332 } },
+  "about": [
+    { "message": "build: a Claude skill for video editing", "date": "today" },
+    { "message": "learn: applying AI to web development", "date": "this week" },
+    { "message": "ship: hacom-galaxy", "date": "last month" },
+    { "message": "init: joined GitHub", "date": "2022" }
+  ],
+  "stack": [
+    "TypeScript", "JavaScript", "Python", "Java",
+    "React", "Next.js", "Node.js", "NestJS",
+    "Prisma", "PostgreSQL", "FastAPI", "LangChain",
+    "Flutter", "Docker", "Git", "Solidity"
+  ],
+  "projects": [
+    {
+      "name": "TalentBridge",
+      "url": "https://github.com/Trinhvhao/TalentBridge",
+      "description": "AI platform that matches students and employers through CV and job matching.",
+      "language": "JavaScript",
+      "tags": ["LangChain", "RAG", "FastAPI"]
+    },
+    {
+      "name": "human-resource-management",
+      "url": "https://github.com/Trinhvhao/human-resource-management",
+      "description": "HR system with role-based access, attendance, leave, overtime and payroll parts.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "NestJS", "Prisma"]
+    },
+    {
+      "name": "low-resolution-license-plate-recognition",
+      "url": "https://github.com/Trinhvhao/low-resolution-license-plate-recognition",
+      "description": "Deep learning pipeline that detects and reads license plates in low-resolution images.",
+      "language": "Python",
+      "tags": ["Deep learning", "Vision"]
+    },
+    {
+      "name": "secure-pharma",
+      "url": "https://github.com/Trinhvhao/secure-pharma",
+      "description": "Pharmacy management system hardened against common web vulnerabilities.",
+      "language": "JavaScript",
+      "tags": ["React", "SQL Server", "Security"]
+    }
+  ],
+  "links": {
+    "tiktok": "https://www.tiktok.com/@itlamcontent.th",
+    "github": "https://github.com/Trinhvhao",
+    "linkedin": "https://linkedin.com/in/hayyie111",
+    "email": "haotrinh142@gmail.com"
+  }
+}
